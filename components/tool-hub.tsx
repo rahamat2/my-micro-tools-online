@@ -1,6 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
+import NextImage from "next/image";
 import {
   ArrowRight, ArrowUpRight, Cake, Calculator, CaseSensitive, Check,
   FileImage, FileText, Files, Heart, Image as ImageIcon, Moon, Percent, QrCode, Ruler,
@@ -132,7 +133,7 @@ export default function ToolHub() {
   return <div className="app-shell">
     <header className="site-header">
       <div className="header-inner">
-        <a className="brand" href="#" aria-label="My Micro Tools home"><span className="brand-mark"><Sparkles size={19} fill="currentColor" /></span><span>micro<span className="brand-light">tools</span><small>.online</small></span></a>
+        <a className="brand" href="#" aria-label="my micro tools online home"><NextImage className="brand-mark" src="/mto_brand_logo.png" alt="" width={31} height={31} priority /><span>my micro tools online</span></a>
         <nav className="desktop-nav" aria-label="Main navigation"><a href="#tools">Explore tools</a><a href="#favorites">Favorites</a><a href="#about">About</a></nav>
         <div className="header-actions"><button className="header-search" aria-label="Focus tool search" onClick={() => { searchRef.current?.focus(); window.scrollTo({ top: 0, behavior: "smooth" }); }}><Search size={16} /><span>Find a tool</span><kbd>⌘ K</kbd></button><button className="theme-toggle" onClick={toggleTheme} aria-label={`Switch to ${darkMode ? "light" : "dark"} mode`}>{darkMode ? <Sun size={18} /> : <Moon size={18} />}</button></div>
       </div>
@@ -167,6 +168,6 @@ export default function ToolHub() {
       </div>
     </main>
 
-    <footer id="about" className="site-footer"><div className="footer-inner"><a className="brand" href="#" aria-label="My Micro Tools home"><span className="brand-mark"><Sparkles size={18} fill="currentColor" /></span><span>micro<span className="brand-light">tools</span><small>.online</small></span></a><p>Small Tools. Big Convenience.</p><div className="footer-copy">© My Micro Tools <span>·</span> Made for the little things</div></div></footer>
+    <footer id="about" className="site-footer"><div className="footer-inner"><a className="brand" href="#" aria-label="my micro tools online home"><NextImage className="brand-mark" src="/mto_brand_logo.png" alt="" width={26} height={26} /><span>my micro tools online</span></a><p>Small Tools. Big Convenience.</p><div className="footer-copy">© my micro tools online <span>·</span> Made for the little things</div></div></footer>
   </div>;
 }
