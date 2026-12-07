@@ -2,7 +2,7 @@
 
 **Small Tools. Big Convenience.**
 
-A responsive, single-page collection of 15 everyday tools. Open any tool without leaving the page; calculations and conversions run instantly, and image/PDF files are processed locally in your browser.
+A responsive, single-page collection of 35 everyday tools. Open any tool without leaving the page; calculations and conversions run instantly, and image/PDF files are processed locally in your browser.
 
 ## Run locally
 
@@ -18,13 +18,15 @@ Open [http://localhost:3000](http://localhost:3000). Create an optimized product
 ## Included tools
 
 - **Calculators:** basic calculator with expression history, percentage calculator, age calculator, BMI calculator with metric/imperial units.
-- **Converters:** length, weight, and temperature.
-- **Text tools:** word counter and case converter.
+- **Advanced calculators:** loan EMI with amortization chart, successive discounts, VAT/tax, simple and compound interest, and date differences.
+- **Converters:** length, weight, temperature, area, volume (US and imperial units), speed, data storage (decimal and binary), and number bases (BigInt).
+- **Text tools:** word counter, case converter, duplicate-line remover, find and replace with match highlighting, line sorter, and Lorem Ipsum generator.
 - **Utilities:** QR code generator for URLs, text, and Wi-Fi; password generator using the browser's cryptographic random number generator.
-- **Image tools:** image resizer with aspect-ratio control and PNG/JPG/WebP export.
+- **Image tools:** image resizer with aspect-ratio control, image compressor, format converter, and HEX/RGB/HSL color picker.
 - **PDF tools:** JPG to PDF, merge PDF, and extract PDF pages or ranges.
+- **Developer utilities:** JSON formatter/validator, Unicode-aware Base64 encode/decode, and URL/component encode/decode.
 
-Search, category filters, favorites, recently used tools, light/dark mode, responsive layouts, and keyboard-accessible controls are included. Press **Ctrl/⌘ + K** to focus search.
+Search across 35 tools, dynamic category counts, favorites, the five most recently used tools, related-tool links, light/dark mode, responsive layouts, and keyboard-accessible controls are included. Press **Ctrl/⌘ + K** to focus search.
 
 ## Privacy
 
